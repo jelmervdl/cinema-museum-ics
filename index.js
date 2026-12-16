@@ -54,7 +54,7 @@ function scrape(page, callback) {
 
 async function main() {
   const calendar = ical({
-    name: "The Nickel",
+    name: "Cinema Museum",
   });
   const browser = new Browser({
     settings: {
